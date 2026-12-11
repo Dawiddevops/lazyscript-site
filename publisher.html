@@ -29,10 +29,11 @@
     const redirectUri = window.location.origin + window.location.pathname;
     const authUrl = "https://www.tiktok.com/v2/auth/authorize/"
       + "?client_key=sbawf8zgqs7n1h3fsi"
-      + "&scope=" + encodeURIComponent("user.info.basic,video.upload,video.publish")
+      + "&scope=" + encodeURIComponent("user.info.basic,video.upload")
       + "&response_type=code"
       + "&redirect_uri=" + encodeURIComponent(redirectUri)
-      + "&state=lazyscript_web";
+      + "&state=lazyscript_web"
+      + "&disable_auto_auth=1";
     document.getElementById("authBtn").href = authUrl;
 
     if (code) {
